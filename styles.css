@@ -1,0 +1,64 @@
+/* style.css */
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* Creates three columns, each taking an equal fraction of the available space */
+  grid-auto-rows: 1fr;
+  gap: 3px; /* Adds space between the items */
+  
+  background-color: #000000;
+  border: 2px solid black;
+  border-radius: 2%;
+
+  padding: 1%;
+  margin: 5%;
+
+  height: 60vh;
+  max-width: 70vw;
+}
+
+:root {
+  --calc-radius: 5px;
+}
+
+.full-span { 
+    grid-column: 1 / 5; 
+    border-radius: var(--calc-radius);
+    /* Starts at the first row line and ends at the last (4th) row line */
+    background-color: white;
+    text-align: right;
+    border: 2px solid black;
+    padding: 20px;
+}
+
+.item {
+    background-color: #dee3e4;
+    border-radius: var(--calc-radius);
+    text-align: center;
+}
+
+.item:hover {
+    background-color: #c5ced1;
+}
+
+/* mouse click */
+.item:active {
+  background-color: #d6d9db;
+  transform: scale(0.96);
+}
+
+.operator {
+    background-color: #51647c;
+    color: white;
+}
+
+
+.operator:hover {
+    background-color: #46576d;
+}
+
+/* mouse click */
+.operator:active {
+  background-color: #627080;
+  transform: scale(0.96);
+}
